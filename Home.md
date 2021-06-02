@@ -3,4 +3,4 @@
 
 
 
-### This was my introduction to modding, and it still only took around 20 minutes. This mod is so simple (I just copied the recipe from a previous version that still had it) that it should work across versions, but how far forward or back it will still work is yet to be seen.
+This was my introduction to modding, and it still only took around 20 minutes. This mod is so simple (I just copied the recipe from a previous version that still had it) that it should work across versions, but how far forward or back it will still work is yet to be seen.
